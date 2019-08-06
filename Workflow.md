@@ -46,7 +46,7 @@
 
 Documentation: https://git-scm.com/docs
 
-![git-cheat-sheet](/uploads/73f8010bbd2470c8f851aa5418ed29ae/git-cheat-sheet.png)
+![git-cheat-sheet](https://www.git-tower.com/blog/content/posts/54-git-cheat-sheet/git-cheat-sheet-large01.png)
 
 **How to run CI locally**
 * Run "vendor/bin/phpunit" in your terminal within the project directory
